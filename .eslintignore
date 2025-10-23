@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+
+# Production builds
+.next
+out
+build
+dist
+
+# Cache and temporary files
+.cache
+.turbo
+*.log
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment files
+.env*.local
+
